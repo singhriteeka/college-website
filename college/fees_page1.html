@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Pay Fees - GGU</title>
+
+  <link rel="shortcut icon" href="image/favicon.ico">
+  <link rel="stylesheet" href="fees_style1.CSS">
+
+  <!-- Font Awesome (kept for same design) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+
+<body>
+<section class="header">
+
+<!-- NAVBAR -->
+<nav>
+    <a href="index.html"><img src="litimage.jpeg" id="logo-img"></a>
+
+    <div class="nav-links" id="navLinks">
+        <span class="icon" onclick="hidemenu()">&#10005;</span>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Admission_page.html">Admission</a></li>
+            <li><a href="index.html#course_call">Course</a></li>
+            <li><a href="fees_page.html">Fees</a></li>
+            <li><a href="Contact_page.html">Contact</a></li>
+        </ul>
+    </div> 
+    <span class="icon" onclick="showmenu()">&#9776;</span>
+</nav>
+
+<!-- ✅ ONLY ONE FORM -->
+<form onsubmit="return false;">
+<div class="wrapper">
+<div class="r_form_wrap">
+
+<div class="title">
+  <p id="header_fees">Online Pay Fees</p>
+</div>
+
+<div class="r_form">
+
+<!-- COURSE -->
+<div class="input_wrap">
+  <label>Course</label>
+  <div class="input_item">
+    <i class="fa fa-bars" id="icon"></i>
+    <select id="course" class="input" required>
+      <option>Select the Course</option>
+      <option>BCA 2021-2022 Batch</option>
+    </select>
+  </div>
+</div>
+
+<!-- UID -->
+<div class="input_wrap">
+  <label>Your UID/Enrollment no</label>
+  <div class="input_item">
+    <i class="fa fa-list-ol" id="icon"></i>
+    <input type="number" class="input" id="uid" placeholder="Enter last two digits">
+  </div>
+</div>
+
+<p id="uid_detail">Ex: FCAB2101101001 → enter: 01</p>
+
+<input type="button" class="button" value="Get" onclick="getInputValue()">
+
+<br><br>
+
+<!-- NAME -->
+<div class="input_wrap">
+  <label>Student Name</label>
+  <div class="input_item">
+    <i class="fa fa-user" id="icon"></i>
+    <p id="demo" class="input"></p>
+  </div>
+</div>
+
+<!-- FEES -->
+<div class="input_wrap">
+  <label>Pending Fees</label>
+  <div class="input_item">
+    <i class="fa fa-credit-card" id="icon"></i>
+    <p id="demo1" class="input"></p>
+  </div>
+</div>
+
+<!-- PAY BUTTON -->
+<input type="button" class="button" value="Pay Fees" onclick="payFees()">
+
+</div>
+</div>
+</div>
+</form>
+
+</section>
+
+<div class="none_div"></div>
+
+<!-- JS -->
+<script src="javascript/fees_script.js"></script>
+
+<script>
+var navLinks = document.getElementById("navLinks");
+
+function showmenu(){
+    navLinks.style.right="0";
+}
+
+function hidemenu(){
+    navLinks.style.right="-200px";
+}
+
+/* FAST VERSION (NO SMTP) */
+function payFees(){
+    alert("Payment Successful!\nThank you - Team GGU");
+}
+</script>
+
+</body>
+</html>

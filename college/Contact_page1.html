@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - GGU</title>
+
+    <link rel="shortcut icon" href="image/favicon.ico">
+    <link rel="stylesheet" href="contact_style1.css">
+
+    <!-- Font Awesome (kept for same look) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body>
+
+<section class="header">
+    <nav>
+        <a href="index.html"><img src="litimage.jpeg" id="logo-img"></a>
+
+        <div class="nav-links" id="navLinks">
+            <span class="icon" onclick="hidemenu()">&#10005;</span>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Admission_page.html">Admission</a></li>
+                <li><a href="#">Course</a></li>
+                <li><a href="fees_page.html">Fees</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div> 
+        <span class="icon" onclick="showmenu()">&#9776;</span>
+    </nav>
+
+    <div class="wrapper">
+        <div class="r_form_wrap">
+            <div class="title">
+                <p>Contact form</p>
+            </div>
+
+            <div class="r_form">
+                <form onsubmit="sendmail(); return false;">
+                    
+                    <div class="input_wrap">
+                        <label>Your Name</label>
+                        <div class="input_item">
+                            <i class="fa fa-user" id="icon"></i>
+                            <input type="text" id="yourname" class="input" required>
+                        </div>
+                    </div>
+
+                    <div class="input_wrap">
+                        <label>Email</label>
+                        <div class="input_item">
+                            <i class="fa fa-envelope" id="icon"></i>
+                            <input type="email" id="emailaddress" class="input" required>
+                        </div>
+                    </div>
+
+                    <div class="input_wrap">
+                        <label>Message</label>
+                        <div class="input_item">
+                            <i class="fa fa-commenting" id="icon"></i>
+                            <textarea id="message" class="mess" required></textarea>
+                        </div>
+                    </div>
+
+                    <input type="submit" class="button" value="Send Message">
+                    <input type="reset" class="clear_ad" value="Clear">
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+function sendmail(){
+    alert("Message Sent Successfully!");
+    document.querySelector("form").reset();
+}
+
+var navLinks = document.getElementById("navLinks");
+function showmenu(){ navLinks.style.right="0"; }
+function hidemenu(){ navLinks.style.right="-200px"; }
+</script>
+
+</body>
+</html>

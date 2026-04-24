@@ -1,0 +1,178 @@
+@font-face {
+   font-family: myFirstFont;
+   src: url(../Poppins/Poppins-Regular.ttf);
+}
+@font-face {
+   font-family: bold;
+   src: url(../Poppins/Poppins-Bold.ttf);
+}
+
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: myFirstFont;
+}
+
+/* ===== REMOVE EXTRA BODY BACKGROUND (BIG SPEED FIX) ===== */
+body{
+   font-size: 14px;
+   color: #000024;
+}
+
+/* ===== HEADER BACKGROUND (ONLY ONCE) ===== */
+.header{
+   min-height: 100vh;
+   width: 100%;
+   background-image: linear-gradient(rgba(4,9,30,0.6),rgba(4,9,30,0.6)),
+                     url(../image/background.jpg);
+   background-position: center;
+   background-size: cover;
+}
+
+/* ===== NAVBAR FIX ===== */
+nav{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 10px 5%;
+}
+
+/* ===== LOGO FIX ===== */
+#logo-img{
+   width: 80px;
+   height: auto;
+   display: block;
+}
+
+/* ===== NAV LINKS ===== */
+.nav-links{
+   flex: 1;
+   text-align: right;
+}
+
+.nav-links ul li{
+   list-style: none;
+   display: inline-block;
+   padding: 8px 12px;
+}
+
+.nav-links a{
+   color: #fff;
+   text-decoration: none;
+   font-size: 16px;
+}
+
+.nav-links ul li::after{
+   content: '';
+   width: 0%;
+   height: 2px;
+   background: #ff0000;
+   display: block;
+   margin: auto;
+   transition: 0.5s;
+}
+
+.nav-links ul li:hover::after{
+   width: 100%;
+}
+
+.icon{
+   display:none;
+}
+
+/* ===== FORM ===== */
+.wrapper{
+   display: flex;
+   justify-content: center;
+   margin-top: 40px;
+}
+
+.r_form_wrap{
+   width: 500px;
+   max-width: 100%;
+}
+
+.title{
+   padding: 25px;
+   background: #fff;
+   margin-bottom: 20px;
+}
+
+.title p{
+   font-size: 25px;
+   text-align: center;
+   font-family: bold;
+}
+
+.r_form{
+   padding: 40px;
+   background: rgba(255,255,255,0.95);
+}
+
+.input_wrap{
+   margin-bottom: 20px;
+}
+
+.input_item{
+   position: relative;
+}
+
+.input, .mess{
+   width: 100%;
+   padding: 10px 20px 10px 45px;
+   border: 2px solid #eee;
+}
+
+.mess{
+   height: 150px;
+}
+
+#icon{
+   position: absolute;
+   top: 12px;
+   left: 15px;
+}
+
+/* BUTTONS */
+.button, .clear_ad{
+   width: 100%;
+   padding: 10px;
+   margin-top: 10px;
+   border: none;
+   color: white;
+   cursor: pointer;
+}
+
+.button{
+   background: #3e2093;
+}
+
+.clear_ad{
+   background: #1a0065;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:700px){
+
+   .nav-links{
+       position: absolute;
+       background: #f44336;
+       height: 100vh;
+       width: 200px;
+       top: 0;
+       right: -200px;
+       transition: 0.5s;
+   }
+
+   .nav-links ul li{
+       display: block;
+   }
+
+   .icon{
+       display: block;
+       color: #fff;
+       font-size: 25px;
+       cursor: pointer;
+   }
+}
